@@ -1,0 +1,32 @@
+<resources>
+<string name="app_name">Nqubix Fit</string>
+<string name="workout">वर्कआउट</string>
+<string name="settings">सेटिंग्स</string>
+<string name="add">व्यायाम जोड़ें</string>
+<string name="empty">पहला व्यायाम जोड़ें</string>
+<string name="name">नाम</string>
+<string name="reps">रेप्स</string>
+<string name="seconds">सेकंड</string>
+<string name="sets">सेट</string>
+<string name="rest_s">ब्रेक (सेकंड)</string>
+<string name="save">सेव करें</string>
+<string name="delete">हटाएँ</string>
+<string name="cancel">रद्द करें</string>
+<string name="start">शुरू करें</string>
+<string name="warm">वार्म अप</string>
+<string name="rest">ब्रेक</string>
+<string name="cool">कूल डाउन</string>
+<string name="pause">रोकें</string>
+<string name="resume">जारी रखें</string>
+<string name="skip">छोड़ें</string>
+<string name="redo">दोबारा</string>
+<string name="plus">+10 से</string>
+<string name="done">हो गया</string>
+<string name="stop">बंद करें</string>
+<string name="finished">वर्कआउट पूरा हुआ</string>
+<string name="cool_opt">कूल डाउन</string>
+<string name="reminder">दैनिक रिमाइंडर</string>
+<string name="allow_n">नोटिफिकेशन की अनुमति दें</string>
+<string name="allow_a">सटीक अलार्म की अनुमति दें</string>
+<string name="remind_text">व्यायाम का समय</string>
+</resources>

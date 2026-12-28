@@ -1,0 +1,32 @@
+<resources>
+<string name="app_name">Nqubix Fit</string>
+<string name="workout">Workout</string>
+<string name="settings">Settings</string>
+<string name="add">Add exercise</string>
+<string name="empty">Add your first exercise</string>
+<string name="name">Name</string>
+<string name="reps">Reps</string>
+<string name="seconds">Seconds</string>
+<string name="sets">Sets</string>
+<string name="rest_s">Break (seconds)</string>
+<string name="save">Save</string>
+<string name="delete">Delete</string>
+<string name="cancel">Cancel</string>
+<string name="start">Start</string>
+<string name="warm">Warm up</string>
+<string name="rest">Break</string>
+<string name="cool">Cool down</string>
+<string name="pause">Pause</string>
+<string name="resume">Resume</string>
+<string name="skip">Skip</string>
+<string name="redo">Redo</string>
+<string name="plus">+10s</string>
+<string name="done">Done</string>
+<string name="stop">Stop</string>
+<string name="finished">Workout complete</string>
+<string name="cool_opt">Cool down</string>
+<string name="reminder">Daily reminder</string>
+<string name="allow_n">Allow notifications</string>
+<string name="allow_a">Allow exact alarms</string>
+<string name="remind_text">Time to exercise</string>
+</resources>
